@@ -1,0 +1,473 @@
+/* RubikLab Algorithms Library Styles */
+#view-algs {
+  max-width: 1480px;
+  margin: 0 auto;
+  padding: 18px;
+}
+
+.algs-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.algs-panel {
+  background: rgba(19, 26, 42, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+
+/* Header & Progress Summary */
+.algs-top-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.algs-title-wrap h2 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: var(--text);
+}
+
+.algs-title-wrap p {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.algs-progress-box {
+  min-width: 260px;
+  flex: 0 1 360px;
+  background: rgba(15, 22, 38, 0.72);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+
+.algs-progress-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+  margin-bottom: 6px;
+  gap: 8px;
+}
+
+.algs-progress-head strong {
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.algs-progress-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.16);
+  overflow: hidden;
+}
+
+.algs-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--success));
+  transition: width 0.25s ease;
+}
+
+/* Puzzle Tabs */
+.algs-puzzle-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.algs-puzzle-tab {
+  border: 1px solid var(--border);
+  background: rgba(25, 34, 54, 0.78);
+  color: var(--muted);
+  padding: 8px 14px;
+  border-radius: 10px;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.algs-puzzle-tab:hover:not(.active) {
+  color: var(--text);
+  border-color: rgba(56, 189, 248, 0.45);
+}
+
+.algs-puzzle-tab.active {
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(129, 140, 248, 0.22));
+  border-color: var(--accent);
+  color: var(--text);
+  box-shadow: 0 2px 12px rgba(56, 189, 248, 0.22);
+}
+
+.algs-tab-count {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.16);
+  color: var(--muted);
+}
+
+.algs-puzzle-tab.active .algs-tab-count {
+  background: rgba(56, 189, 248, 0.24);
+  color: var(--accent);
+}
+
+/* Set Chips */
+.algs-set-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 14px;
+}
+
+.algs-set-chip {
+  border: 1px solid var(--border);
+  background: rgba(15, 22, 38, 0.7);
+  color: var(--muted);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.algs-set-chip:hover:not(.active) {
+  color: var(--text);
+  border-color: rgba(129, 140, 248, 0.5);
+}
+
+.algs-set-chip.active {
+  background: var(--accent);
+  color: #0b0f19;
+  border-color: var(--accent);
+  font-weight: 700;
+}
+
+/* Filters Bar */
+.algs-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.algs-search-wrap {
+  flex: 1 1 240px;
+  position: relative;
+}
+
+.algs-search-input {
+  width: 100%;
+  background: rgba(11, 15, 25, 0.75);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  padding: 8px 12px 8px 34px;
+  font-size: 0.85rem;
+  font-family: inherit;
+  outline: none;
+}
+
+.algs-search-input:focus {
+  border-color: var(--accent);
+}
+
+.algs-search-icon {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 0.86rem;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.algs-select {
+  background: rgba(11, 15, 25, 0.75);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: var(--text);
+  padding: 8px 12px;
+  font-size: 0.84rem;
+  font-family: inherit;
+  min-width: 175px;
+  outline: none;
+}
+
+.algs-select:focus {
+  border-color: var(--accent);
+}
+
+.algs-status-pills {
+  display: inline-flex;
+  background: rgba(11, 15, 25, 0.75);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 3px;
+  gap: 3px;
+}
+
+.algs-status-btn {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  padding: 5px 11px;
+  border-radius: 7px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.algs-status-btn.active {
+  background: rgba(56, 189, 248, 0.22);
+  color: var(--accent);
+}
+
+/* Section / Group Heading */
+.algs-results-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: var(--muted);
+  padding: 0 2px;
+}
+
+.algs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+
+/* Card */
+.alg-card {
+  background: rgba(19, 26, 42, 0.82);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color 0.16s ease, transform 0.16s ease;
+}
+
+.alg-card:hover {
+  border-color: rgba(56, 189, 248, 0.45);
+}
+
+.alg-card.is-learned {
+  border-color: rgba(34, 197, 94, 0.42);
+}
+
+.alg-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.alg-card-title-group {
+  min-width: 0;
+  flex: 1;
+}
+
+.alg-card-name {
+  font-weight: 700;
+  font-size: 0.94rem;
+  color: var(--text);
+  line-height: 1.3;
+}
+
+.alg-card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 4px;
+}
+
+.alg-badge {
+  font-size: 0.69rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.14);
+  color: var(--muted);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+}
+
+.alg-badge.set {
+  background: rgba(129, 140, 248, 0.15);
+  color: #c7d2fe;
+  border-color: rgba(129, 140, 248, 0.3);
+}
+
+.alg-learn-toggle {
+  flex-shrink: 0;
+  border: 1px solid rgba(245, 158, 11, 0.38);
+  background: rgba(245, 158, 11, 0.12);
+  color: #fcd34d;
+  padding: 4px 9px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.alg-learn-toggle.learned {
+  border-color: rgba(34, 197, 94, 0.48);
+  background: rgba(34, 197, 94, 0.16);
+  color: #86efac;
+}
+
+.alg-card-body {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.alg-svg-box {
+  width: 96px;
+  height: 96px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: rgba(11, 15, 25, 0.78);
+  border: 1px solid rgba(38, 51, 77, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.alg-svg-box svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.alg-info-col {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.alg-seq-box {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: var(--accent);
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.24);
+  border-radius: 8px;
+  padding: 7px 9px;
+  word-break: break-word;
+  user-select: all;
+}
+
+.alg-alt-seq {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.75rem;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+.alg-card-desc {
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.alg-card-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: auto;
+  padding-top: 4px;
+  border-top: 1px solid rgba(38, 51, 77, 0.55);
+}
+
+.alg-btn {
+  border: 1px solid var(--border);
+  background: rgba(25, 34, 54, 0.85);
+  color: var(--text);
+  padding: 6px 11px;
+  border-radius: 8px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.15s ease;
+}
+
+.alg-btn:hover {
+  border-color: var(--accent);
+}
+
+.alg-btn.copied {
+  border-color: var(--success);
+  color: #86efac;
+  background: rgba(34, 197, 94, 0.15);
+}
+
+.alg-btn-3d {
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.22), rgba(129, 140, 248, 0.22));
+  border-color: rgba(56, 189, 248, 0.45);
+  color: #bae6fd;
+  margin-left: auto;
+}
+
+.alg-btn-3d:hover {
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.34), rgba(129, 140, 248, 0.34));
+  color: #fff;
+}
+
+.algs-empty {
+  background: rgba(19, 26, 42, 0.78);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 36px 18px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  #view-algs {
+    padding: 12px;
+  }
+  .algs-grid {
+    grid-template-columns: 1fr;
+  }
+  .alg-svg-box {
+    width: 84px;
+    height: 84px;
+  }
+}
